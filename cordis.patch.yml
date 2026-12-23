@@ -1,0 +1,4 @@
+# id: any unique id; name: must equal "name" in package.json.
+- insert:
+    - id: dsh-aliyun-student-coupon
+      name: dsh-aliyun-student-coupon

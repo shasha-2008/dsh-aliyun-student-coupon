@@ -1,6 +1,6 @@
 {
   "name": "dsh-aliyun-student-coupon",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
@@ -13,7 +13,7 @@
     }
   },
   "engines": {
-    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
   },
   "dshGo": {
     "v": 1,

@@ -33,11 +33,15 @@ dsh-go 手机原生插件：显示阿里云 **300 元学生认证优惠券（抵
    ```
 
    嫌麻烦也可以直接挂系统策略 `AliyunBSSReadOnlyAccess`。
-3. 把下面这段 JSON 复制到剪贴板，回到 App 点输入框上方的胶囊 **「录入 AK」**，插件会自动保存并立刻查询（不需要手动建文件）：
+3. 回到 App 点输入框上方的胶囊 **「录入 AK」**。剪贴板里放下面任意一种内容都能识别并自动保存（不需要手动建文件）：
 
-   ```json
-   {"akId":"LTAI5t…","akSecret":"…"}
-   ```
+   - RAM 控制台里复制的两行原文（带 `AccessKey ID:` / `AccessKey Secret:` 标签）
+   - 两行纯文本：上面是 ID，下面是 Secret
+   - 或者这段 JSON：
+
+     ```json
+     {"akId":"LTAI5t…","akSecret":"…"}
+     ```
 
    也可以手写配置文件 `~/.dsh/aliyun-coupon.json`：
 

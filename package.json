@@ -1,11 +1,15 @@
 {
   "name": "dsh-aliyun-student-coupon",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "type": "module",
   "main": "lib/index.js",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
     }
   },
   "engines": {
@@ -68,7 +72,7 @@
       ]
     }
   },
-  "description": "dsh-go 原生插件：查看阿里云 300 元学生认证抵扣金的余额、已用额度与到期时间",
+  "description": "同一个插件同时支持 DSH Go 手机 App 与 DSH 网页版/桌面版：查看阿里云 300 元学生认证抵扣金的余额、已用额度、到期时间和下次可领时间。",
   "license": "MIT",
   "keywords": [
     "dsh-plugin",
@@ -87,8 +91,16 @@
   "homepage": "https://github.com/shasha-2008/dsh-aliyun-student-coupon",
   "files": [
     "lib",
+    "locale",
+    "icon.svg",
     "cordis.patch.yml",
     "README.md",
     "LICENSE"
-  ]
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  }
 }
